@@ -91,4 +91,6 @@ Błędy i obserwacje z rozgrywki należy opisywać jako konkretne przykłady: po
 
 ## Licencja
 
-Na tym etapie repozytorium nie deklaruje licencji open source. Publiczna widoczność kodu na GitHubie nie oznacza automatycznie udzielenia licencji na jego kopiowanie, modyfikowanie ani redystrybucję. Warunki licencyjne zostaną określone osobno.
+Projekt jest udostępniany na warunkach licencji [MIT](LICENSE). Możesz używać, kopiować, modyfikować, łączyć, publikować, rozpowszechniać, sublicencjonować i sprzedawać kopie oprogramowania, pod warunkiem zachowania informacji o prawach autorskich oraz treści licencji.
+
+Licencja MIT nie oznacza, że prywatny plugin został opublikowany w katalogu ChatGPT ani że jego instalacja jest automatycznie dostępna na innych kontach. Dostępność i sposób instalacji zależą od platformy oraz uprawnień użytkownika.
