@@ -1,0 +1,24 @@
+{
+  "name": "rzeczpospolita",
+  "version": "0.1.0",
+  "description": "Prywatny Mistrz Gry do narracyjnej kampanii historycznej osadzonej w realiach Rzeczypospolitej Obojga Narodów i jej pograniczy w XVII wieku.",
+  "author": {
+    "name": "FRS"
+  },
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Rzeczpospolita",
+    "shortDescription": "Historyczne RPG XVII wieku",
+    "longDescription": "Prywatny Mistrz Gry do nieliniowej, narracyjnej kampanii w realiach Rzeczypospolitej Obojga Narodów, domyślnie około Roku Pańskiego 1670. Prowadzi świat, postacie niezależne, konflikty i konsekwencje; stosuje lekką mechanikę K20/K12, pilnuje ciągłości kampanii, realiów historycznych i decyzyjności gracza. Kampania jest prowadzona w rozmowie ChatGPT, bez zewnętrznej bazy i bez automatycznej synchronizacji między wątkami.",
+    "developerName": "FRS",
+    "category": "Entertainment",
+    "capabilities": [],
+    "logo": "./assets/icon.png",
+    "composerIcon": "./assets/icon.png",
+    "defaultPrompt": [
+      "Rozpocznij nową kampanię. Najpierw poproś mnie o historię mojej postaci.",
+      "Kontynuuj kampanię na podstawie dotychczasowego stanu i wydarzeń.",
+      "Pokaż aktualny stan bohatera i zapisz punkt kontrolny kampanii."
+    ]
+  }
+}
