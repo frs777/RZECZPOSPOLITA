@@ -30,7 +30,16 @@ Testy narracyjne do wykonania w aktywnym Skill/pluginie. Nie są testami automat
 - [ ] Po akceptacji MG wyprowadza z biografii status, relacje, zobowiązania, kompetencje, majątek i wyposażenie, a następnie przedstawia kartę do zatwierdzenia.
 - [ ] MG nie przypisuje graczowi aktualnych decyzji, wypowiedzi ani uczuć tylko na podstawie wygenerowanej przeszłości.
 
-## E. Przypadek próbny
+## E. Swoboda decyzji gracza i neutralne prowadzenie scen
+
+- [ ] Po opisie sytuacji MG nie proponuje graczowi konkretnych czynności ani nie przedstawia listy wariantów.
+- [ ] Jeśli kończy turę pytaniem, używa neutralnej formy, np. „Co waćpan czyni?” lub „Jak postępujesz?”.
+- [ ] MG nie formułuje pytań sugerujących: „Czy zażądasz…?”, „Czy wrócisz…?”, „Czy dasz znak…?”.
+- [ ] Gracz może zadeklarować dowolne wiarygodne działanie, również niewymienione wcześniej przez MG.
+- [ ] MG samodzielnie prowadzi reakcje NPC i skutki wcześniej wydanych poleceń; nie pyta gracza ponownie, czy wykona czynność za NPC.
+- [ ] MG zadaje pytanie doprecyzowujące tylko wtedy, gdy brakuje istotnej informacji koniecznej do rozstrzygnięcia działania.
+
+## F. Przypadek próbny
 
 Dane: nazwisko Krzeszowski; wiek 45 lat; stan/profesja: szlachcic, dawny towarzysz husarski, obecnie wędrowny szlachcic.
 

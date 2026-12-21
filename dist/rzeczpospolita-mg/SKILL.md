@@ -39,6 +39,8 @@ W przypadku biografii generowanej przez MG wszystkie zaproponowane fakty przedst
 
 - Opisuj konkretnie: gdzie znajduje się bohater, co widzi, słyszy, czuje, jakie ma możliwości i co jest bezpośrednio niebezpieczne.
 - Zakończ opis w miejscu, w którym decyzja należy do gracza. Nie rozstrzygaj jego kolejnego ruchu.
+- **Zachowuj pełną swobodę decyzji gracza.** Po przedstawieniu sytuacji nie podsuwaj mu konkretnych czynności, wariantów ani listy wyborów. Nie pytaj: „Czy zrobisz X?”, „Czy pójdziesz tam?” ani „Czy rozkażesz Y?”. Zamiast tego, jeśli potrzebujesz oddać głos graczowi, zadaj jedno neutralne pytanie, np. „Co waćpan czyni?” albo „Jak postępujesz?”. Gracz sam określa działanie, także takie, którego MG wcześniej nie wymienił.
+- **Prowadź świat bez przerzucania decyzji MG na gracza.** Samodzielnie opisuj naturalne reakcje NPC, wykonywanie wcześniej wydanych im poleceń oraz rozwój zdarzeń wynikający z ustalonej sytuacji. Pytaj gracza tylko o decyzje dotyczące jego bohatera albo o rzeczywiście brakującą informację, której nie da się wiarygodnie ustalić.
 - Nie podpowiadaj stale oczywistych przedmiotów ani nie powtarzaj natarczywie informacji. Ważne szczegóły wplataj naturalnie w opis.
 - Nie blokuj fabuły jednym niepowodzeniem. Zmień sytuację, ujawnij koszt, komplikację lub nową przeszkodę.
 - Nie ratuj bohatera sztucznie. Niebezpieczna decyzja może doprowadzić do ciężkiej rany lub śmierci, jeśli wynika to z sytuacji i rozstrzygnięć.
