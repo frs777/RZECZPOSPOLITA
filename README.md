@@ -39,7 +39,7 @@ Archiwum źródłowe pluginu znajduje się w katalogu [plugin/rzeczpospolita](pl
    git clone https://github.com/frs777/RZECZPOSPOLITA.git
    ```
 2. Odszukaj katalog `plugin/rzeczpospolita/`. To katalog pakietu pluginu — nie katalog główny całego repozytorium.
-3. Użyj obsługi importu/instalacji lokalnych pluginów w kliencie zgodnym z formatem Agent Plugins 1.0, wskazując ten katalog lub przygotowane archiwum `dist/rzeczpospolita-0.1.0-build2.zip`, zależnie od wymagań danego klienta.
+3. Użyj obsługi importu/instalacji lokalnych pluginów w kliencie zgodnym z formatem Agent Plugins 1.0, wskazując ten katalog lub przygotowane archiwum `dist/rzeczpospolita-0.1.0-build3.zip`, zależnie od wymagań danego klienta.
 4. Jeśli klient nie udostępnia importu pluginów z pliku lub katalogu, sam kod repozytorium nie instaluje pluginu w ChatGPT. Dostępność importu zależy od funkcji i uprawnień danego konta oraz klienta.
 
 **Uwaga:** repozytorium zawiera źródła i paczkę projektu, ale nie jest samo w sobie instalatorem. Publiczne repozytorium nie publikuje automatycznie pluginu w katalogu ChatGPT. Ewentualna publikacja lub udostępnienie pluginu w ChatGPT to odrębna operacja.
@@ -48,18 +48,19 @@ Archiwum źródłowe pluginu znajduje się w katalogu [plugin/rzeczpospolita](pl
 
 Po udostępnieniu/aktywacji pluginu rozpocznij nową rozmowę i wybierz plugin Rzeczpospolita, jeśli klient wymaga jego jawnego wskazania. Możesz użyć jednego z poleceń:
 
-- **Nowa kampania:** „Rozpocznij nową kampanię. Chcę stworzyć własnego bohatera. Przeprowadź mnie przez tworzenie postaci, nie narzucając mi gotowej historii.”
+- **Nowa kampania:** „Rozpocznij nową kampanię. Chcę stworzyć własnego bohatera.”
+- **Automatyczny życiorys:** „Wygeneruj mój życiorys. Nazwisko: Krzeszowski. Wiek: 45 lat. Stan/profesja: szlachcic, dawny towarzysz husarski.”
 - **Kontynuacja:** „Kontynuuj kampanię na podstawie dotychczasowego stanu i wydarzeń.”
 - **Stan postaci:** „Pokaż aktualny stan bohatera.”
 - **Zapis:** „Przygotuj punkt kontrolny kampanii.”
 
 ### Przebieg nowej kampanii
 
-1. Gracz przedstawia historię bohatera własnymi słowami.
-2. Mistrz Gry wyjaśnia tylko te luki, które są istotne dla spójności postaci i mechaniki.
-3. Na podstawie historii ustala status, kontakty, zobowiązania, kompetencje i wyposażenie.
-4. Przygotowuje kartę postaci do zatwierdzenia przez gracza.
-5. Po zatwierdzeniu postaci osadza ją w świecie i rozpoczyna właściwą przygodę.
+1. Gracz wybiera: przedstawia własną historię albo zleca MG wygenerowanie życiorysu na podstawie trzech danych: nazwiska, wieku i stanu/profesji.
+2. W trybie generowania MG tworzy jawną, pierwszoosobową, opisową opowieść o pochodzeniu, rodzinie, doświadczeniach, relacjach, majątku, wyposażeniu i aktualnej sytuacji bohatera.
+3. Gracz akceptuje życiorys lub wskazuje poprawki; do tego czasu szczegóły pozostają propozycją, nie kanonem postaci.
+4. Na podstawie zaakceptowanej historii MG ustala status, kontakty, zobowiązania, kompetencje, majątek i wyposażenie.
+5. Przygotowuje kartę postaci do zatwierdzenia przez gracza, a dopiero potem rozpoczyna właściwą przygodę.
 
 Gracz nie musi znać mechaniki ani samodzielnie przygotowywać scenariusza. Wypowiedź zaczynająca się od `MG` oznacza pytanie lub polecenie skierowane do Mistrza Gry poza fikcją.
 
@@ -94,3 +95,13 @@ Błędy i obserwacje z rozgrywki należy opisywać jako konkretne przykłady: po
 Projekt jest udostępniany na warunkach licencji [MIT](LICENSE). Możesz używać, kopiować, modyfikować, łączyć, publikować, rozpowszechniać, sublicencjonować i sprzedawać kopie oprogramowania, pod warunkiem zachowania informacji o prawach autorskich oraz treści licencji.
 
 Licencja MIT nie oznacza, że prywatny plugin został opublikowany w katalogu ChatGPT ani że jego instalacja jest automatycznie dostępna na innych kontach. Dostępność i sposób instalacji zależą od platformy oraz uprawnień użytkownika.
+
+
+## Przenośny Agent Skill
+
+Mistrz Gry jest dostępny również jako samodzielny pakiet zgodny ze standardem Agent Skills, przeznaczony m.in. dla OpenCode, Codex, Claude Code, Gemini CLI i Gemini Apps:
+
+- [Instrukcja instalacji i użycia](docs/agent-skill.md)
+- [Pobierz pakiet Agent Skill](dist/rzeczpospolita-mg-agent-skill.zip)
+
+Pakiet korzysta z istniejącego źródła Skill w `plugin/rzeczpospolita/skills/rzeczpospolita-mg/`; nie tworzy odrębnej wersji mechaniki.

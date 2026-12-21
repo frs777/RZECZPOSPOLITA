@@ -14,8 +14,12 @@ Narracyjny Mistrz Gry do kampanii historycznej w realiach Rzeczypospolitej Obojg
 - plugin.json — przenośne metadane pluginu Agent Plugins 1.0.
 - .codex-plugin/plugin.json — zgodnościowy overlay dla lokalnych/starszych klientów; zsynchronizowany z manifestem głównym.
 - skills/rzeczpospolita-mg/SKILL.md — główne instrukcje Mistrza Gry.
-- skills/rzeczpospolita-mg/references/ — mechanika, stan kampanii i materiały badawcze.
+- skills/rzeczpospolita-mg/references/ — mechanika, stan kampanii, materiały badawcze oraz moduł tworzenia życiorysu bohatera (`tworzenie-zyciorysu.md`).
 - assets/icon.png — ikona projektu.
+
+## Tworzenie bohatera
+
+Przy rozpoczęciu kampanii gracz może przedstawić własną historię albo poprosić MG o wygenerowanie życiorysu. W drugim wariancie wystarczą trzy dane: nazwisko, wiek i stan/profesja. MG tworzy jawną, pierwszoosobową opowieść, przedstawia ją do akceptacji i dopiero po zatwierdzeniu wyprowadza z niej kartę postaci.
 
 ## Ważne ograniczenie
 
