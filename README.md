@@ -1,7 +1,10 @@
 # RZECZPOSPOLITA
 
+**[Strona projektu](https://frs777.github.io/RZECZPOSPOLITA/)** · **[Repozytorium GitHub](https://github.com/frs777/RZECZPOSPOLITA)**
+
 **Narracyjny Mistrz Gry do historycznego RPG w realiach Rzeczypospolitej Obojga Narodów**
-**Wersja pluginu:** 0.1.3
+**Wersja gry:** 0.1
+**Wydanie techniczne:** 0.1.3
 **Autor projektu:** FRS
 **Język:** polski
 **Status:** wersja do testów rozgrywki
@@ -18,7 +21,7 @@ Projekt kładzie nacisk na historyczne realia, konsekwencje decyzji, wiarygodnyc
 - Mechanika K20 rozstrzyga niepewne działania, a K12 pomaga określać skalę skutków.
 - Walka jest dynamiczna i niebezpieczna; rany mają konkretne następstwa.
 - Czas opisuje się porami dnia, bez współczesnych godzin zegarowych.
-- Kampania jest prowadzona w rozmowie ChatGPT. Nie ma własnego backendu ani automatycznej synchronizacji między rozmowami.
+- Kampania jest prowadzona w rozmowie z wybranym asystentem AI; dostępne są warianty dla ChatGPT, OpenCode, Gemini Web/CLI i środowisk zgodnych z Agent Skills. Nie ma własnego backendu ani automatycznej synchronizacji między rozmowami.
 
 ## Instalacja pluginu w ChatGPT
 
@@ -80,9 +83,11 @@ Przed przeniesieniem kampanii do nowej rozmowy poproś o pełny **punkt kontroln
 - `dist/` — zbudowane archiwa pakietu.
 - `TODO.md` — lista uwag z testów i propozycji do kolejnej aktualizacji.
 
-## Status i ograniczenia wersji 0.1.3
+## Status i ograniczenia wersji gry 0.1
 
-To pierwsza wersja przeznaczona do praktycznych testów. Mechanika jest robocza i wymaga kalibracji w toku rozgrywek. Testy statyczne mechaniki nie zastępują testów narracyjnych w rozmowie z aktywnym pluginem.
+Wersja gry 0.1 określa zasadniczy kształt zasad i rozgrywki. Kolejne numery wydań technicznych — 0.1.1, 0.1.2, 0.1.3, 0.1.4 i 0.1.5 — oznaczają aktualizacje pakietów, narzędzi, dokumentacji i obsługi kampanii; same w sobie nie oznaczają zmiany głównej wersji gry. Aktualne wydanie techniczne tego repozytorium: 0.1.3.
+
+Linia gry 0.1 jest przeznaczona do praktycznych testów. Mechanika pozostaje robocza i wymaga kalibracji w toku rozgrywek. Testy statyczne mechaniki nie zastępują testów narracyjnych w rozmowie z aktywnym pluginem.
 
 Trwałość poza historią rozmowy zapewnia jawny plik snapshotu. Snapshot zawiera rejestr dokonań, księgę majątku i ekwipunku, chronologię, stan świata oraz punkt wznowienia. Szczegóły historyczne należy rozróżniać na potwierdzone fakty, prawdopodobne rekonstrukcje i fikcję kampanii.
 

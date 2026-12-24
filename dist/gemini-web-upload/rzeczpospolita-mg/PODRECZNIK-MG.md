@@ -1,6 +1,8 @@
 # RZECZPOSPOLITA — Podręcznik Mistrza Gry (Gemini Web)
 
-**Wersja źródeł:** 0.1.3  
+**Wersja gry:** 0.1
+
+**Wydanie techniczne źródeł:** 0.1.3
 **Rola:** kompendium referencyjne dla pliku SKILL.md.  
 **Zawartość:** 11 oryginalnych materiałów połączonych w jeden plik Markdown. Treść źródłową zachowano, z wyjątkiem aktualizacji odnośnika katalogowego w sekcji E i oznaczenia sekcji K jako archiwalnej.
 

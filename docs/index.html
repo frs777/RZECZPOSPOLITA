@@ -8,6 +8,7 @@
 <meta property="og:title" content="Rzeczpospolita — historia, przygoda, decyzje">
 <meta property="og:description" content="Narracyjny Mistrz Gry do historycznego RPG w realiach Rzeczypospolitej Obojga Narodów.">
 <meta property="og:type" content="website">
+<meta property="og:image" content="https://frs777.github.io/RZECZPOSPOLITA/assets/rzec.jpeg">
 <title>Rzeczpospolita — narracyjny Mistrz Gry</title>
 <link rel="icon" href="assets/frs-logo.jpeg">
 <link rel="stylesheet" href="assets/site.css">
@@ -20,21 +21,23 @@
       <span><strong>RZECZPOSPOLITA</strong><small>Projekt FRS</small></span>
     </a>
     <nav class="nav-links" aria-label="Nawigacja główna">
-      <a href="#projekt">Projekt</a><a href="#rozgrywka">Rozgrywka</a><a href="#start">Jak zacząć</a><a href="support.html">Pomoc</a><a href="privacy.html">Prywatność</a><a href="terms.html">Warunki</a><a href="https://github.com/frs777/RZECZPOSPOLITA" rel="noopener">GitHub ↗</a>
+      <a href="#projekt">Projekt</a><a href="#rozgrywka">Rozgrywka</a><a href="#platformy">Pobierz</a><a href="#start">Jak zacząć</a><a href="support.html">Pomoc</a><a href="privacy.html">Prywatność</a><a href="terms.html">Warunki</a><a href="https://github.com/frs777/RZECZPOSPOLITA" rel="noopener">GitHub ↗</a>
     </nav>
   </div>
 </header>
 <main>
 <section class="hero">
+  <img class="hero-art" src="assets/rzec.jpeg" alt="Szlachcic przy mapie, z listem i kośćmi, w izbie dworu z widokiem na kresowe pogranicze">
   <div class="container hero-inner">
     <div class="eyebrow">Otwarty projekt FRS · XVII wiek</div>
     <h1>Twoja historia.<br><span>Twoja Rzeczpospolita.</span></h1>
     <p class="hero-lead">Narracyjny Mistrz Gry do historycznego RPG w realiach Rzeczypospolitej Obojga Narodów. Świat, który reaguje na decyzje — i opowieść, której nie wyznacza gotowy scenariusz.</p>
     <div class="actions">
-      <a class="button" href="#start">Poznaj projekt</a>
+      <a class="button" href="#platformy">Wybierz platformę</a>
       <a class="button secondary" href="https://github.com/frs777/RZECZPOSPOLITA" rel="noopener">Zobacz kod na GitHubie ↗</a>
     </div>
     <p class="hero-note"><strong>Otwarty. Bezpłatny. Bez reklam.</strong> Kod projektu jest udostępniony na licencji MIT.</p>
+    <div class="version-line"><span>Wersja gry <strong>0.1</strong></span><span>Wydanie techniczne <strong>0.1.3</strong></span></div>
   </div>
 </section>
 <section class="section paper" id="projekt">
@@ -42,7 +45,7 @@
     <div>
       <div class="eyebrow">O projekcie</div>
       <h2>Nie prowadzisz bohatera po szynach. Tworzysz własną opowieść.</h2>
-      <p>Rzeczpospolita to autorski, narracyjny Mistrz Gry działający w rozmowie z ChatGPT. Prowadzi świat, postacie niezależne, konflikty i konsekwencje. Ty decydujesz, kim jest Twój bohater i co uczyni.</p>
+      <p>Rzeczpospolita to autorski, narracyjny Mistrz Gry dostępny w kilku środowiskach pracy z asystentami AI. Prowadzi świat, postacie niezależne, konflikty i konsekwencje. Ty decydujesz, kim jest Twój bohater i co uczyni.</p>
       <p class="muted">Domyślną epoką jest okolica Roku Pańskiego 1670, lecz czas i region kampanii mogą zostać dobrane do jej założeń.</p>
       <div class="pill-row"><span class="pill">Historyczne realia</span><span class="pill">Nieliniowa fabuła</span><span class="pill">K20 / K12</span><span class="pill">Decyzyjność gracza</span></div>
     </div>
@@ -69,29 +72,43 @@
     </div>
   </div>
 </section>
+<section class="section paper" id="platformy">
+  <div class="container">
+    <div class="section-head"><div class="eyebrow">Wybierz wydanie</div><h2>Ta sama Rzeczpospolita. Różne środowiska.</h2><p class="muted">Wersja gry pozostaje 0.1. Poniższe paczki mają wydanie techniczne 0.1.3 i przenoszą ten sam zestaw zasad do różnych środowisk pracy agentów.</p></div>
+    <div class="download-grid">
+      <article class="download-card"><div class="number">CHATGPT</div><h3>Plugin / Agent Plugin</h3><p>Pakiet projektu przeznaczony dla klientów obsługujących format Agent Plugins.</p><a class="download-link" href="downloads/rzeczpospolita-chatgpt-0.1.3.zip" download>Pobierz pakiet ChatGPT · ZIP</a><a class="download-sub" href="downloads/rzeczpospolita-chatgpt-overlay-0.1.3.zip" download>Wariant nakładkowy / overlay</a></article>
+      <article class="download-card"><div class="number">OPENCODE</div><h3>OpenCode Skill</h3><p>Skill z instrukcją główną i materiałami referencyjnymi.</p><a class="download-link" href="downloads/rzeczpospolita-opencode-0.1.3.zip" download>Pobierz OpenCode · ZIP</a></article>
+      <article class="download-card"><div class="number">GEMINI WEB</div><h3>Gemini Web</h3><p>Pakiet przygotowany do ręcznego przekazania plików w Gemini Web.</p><a class="download-link" href="downloads/rzeczpospolita-gemini-web-0.1.3.zip" download>Pobierz Gemini Web · ZIP</a></article>
+      <article class="download-card"><div class="number">UNIWERSALNY</div><h3>Agent Skill</h3><p>Przenośny Skill dla środowisk zgodnych ze standardem Agent Skills.</p><a class="download-link" href="downloads/rzeczpospolita-agent-skill-0.1.3.zip" download>Pobierz Agent Skill · ZIP</a></article>
+    </div>
+    <p class="download-note">Nie wiesz, który pakiet wybrać? Otwórz <a href="agent-skill.md">instrukcję Agent Skill</a> lub <a href="support.html">stronę pomocy</a>. Dostępność importu zależy od funkcji i uprawnień konkretnej platformy.</p>
+  </div>
+</section>
 <section class="section" id="start">
   <div class="container split">
     <div>
       <div class="eyebrow">Pierwsze kroki</div><h2>Wejdź do opowieści</h2>
-      <p class="muted">Projekt jest przygotowany jako plugin do pracy z ChatGPT. Publiczny kod źródłowy można przeglądać, pobierać i rozwijać zgodnie z licencją MIT.</p>
+      <p class="muted">Wybierz paczkę odpowiednią dla środowiska, w którym prowadzisz rozmowę. Zasady gry są wspólne; różni się sposób instalacji i przekazywania materiałów.</p>
       <ol>
-        <li>Otwórz repozytorium i pobierz kod.</li>
-        <li>Znajdź katalog <code>plugin/rzeczpospolita/</code>.</li>
-        <li>Zaimportuj pakiet w kliencie obsługującym format Agent Plugins, jeśli taka funkcja jest dostępna na Twoim koncie.</li>
-        <li>Rozpocznij rozmowę od stworzenia własnego bohatera.</li>
+        <li>W sekcji „Pobierz” wybierz ChatGPT, OpenCode, Gemini Web albo uniwersalny Agent Skill.</li>
+        <li>Postępuj zgodnie z instrukcją instalacji właściwą dla wybranej platformy — nie każdy klient importuje paczki w ten sam sposób.</li>
+        <li>Rozpocznij nową rozmowę od stworzenia bohatera lub wczytaj wcześniejszy snapshot kampanii.</li>
+        <li>W trakcie kampanii zapisuj stan poleceniem <code>md zapisz</code>; przy wznowieniu użyj <code>md wczytaj</code> i przekaż zapis do nowej rozmowy.</li>
       </ol>
-      <div class="actions"><a class="button" href="https://github.com/frs777/RZECZPOSPOLITA" rel="noopener">Repozytorium i instrukcja ↗</a><a class="button secondary" href="support.html">Potrzebujesz pomocy?</a></div>
+      <div class="version-line"><span>Wersja gry <strong>0.1</strong></span><span>Wydanie techniczne <strong>0.1.3</strong></span></div>
+      <div class="actions"><a class="button" href="agent-skill.md">Instrukcje instalacji ↗</a><a class="button secondary" href="https://github.com/frs777/RZECZPOSPOLITA" rel="noopener">Repozytorium ↗</a><a class="button secondary" href="support.html">Potrzebujesz pomocy?</a></div>
     </div>
-    <div class="quote">Ważne: publiczne repozytorium nie oznacza automatycznie, że plugin jest dostępny w katalogu ChatGPT. Publikacja katalogowa to osobny proces.</div>
+    <div class="quote">Kampania może trwać przez wiele rozmów. Historia bieżącego wątku pomaga zachować ciągłość, a jawny snapshot pozwala przenieść kronikę, rejestry i punkt wznowienia do kolejnej sesji.</div>
   </div>
 </section>
 <section class="section paper" id="faq">
   <div class="container">
     <div class="section-head"><div class="eyebrow">FAQ</div><h2>Najczęstsze pytania</h2></div>
     <div class="faq">
+      <details><summary>Na jakich platformach działa projekt?</summary><p>Dostępne są osobne paczki dla ChatGPT, OpenCode i Gemini Web oraz uniwersalny Agent Skill. Gemini CLI może korzystać z lokalnego Skill; Gemini Web wymaga importu plików przez funkcję Skills. Szczegóły znajdują się w instrukcji instalacji.</p></details>
       <details><summary>Czy projekt jest płatny?</summary><p>Nie. Projekt jest bezpłatny, nie zawiera reklam ani zakupów w pluginie.</p></details>
       <details><summary>Czy kod jest otwarty?</summary><p>Tak. Repozytorium jest publiczne, a projekt udostępniono na licencji MIT.</p></details>
-      <details><summary>Czy plugin ma własną pamięć kampanii?</summary><p>Nie ma własnego backendu ani zewnętrznej bazy danych. Kampania korzysta z historii rozmowy i jawnych zapisów kontrolnych przenoszonych przez gracza.</p></details>
+      <details><summary>Jak zachować ciągłość kampanii między rozmowami?</summary><p>Projekt nie korzysta z własnego backendu ani zewnętrznej bazy danych. Ciągłość zapewnia historia rozmowy oraz jawny snapshot Markdown, który przenosi kronikę, ważne zdarzenia, rejestry, otwarte sprawy i punkt wznowienia. Gracz zapisuje go poleceniem <code>md zapisz</code> i przekazuje przy wznowieniu kampanii.</p></details>
       <details><summary>Czy plugin jest już w katalogu ChatGPT?</summary><p>Publiczne repozytorium i publikacja w katalogu ChatGPT to odrębne rzeczy. Status katalogowy zostanie podany dopiero po zakończeniu procesu platformy.</p></details>
       <details><summary>Czy trzeba znać mechanikę?</summary><p>Nie. Mistrz Gry prowadzi rozgrywkę i wyjaśnia zasady wtedy, gdy są potrzebne.</p></details>
       <details><summary>Jak zgłosić błąd lub propozycję?</summary><p>Skorzystaj ze strony pomocy albo zgłoś problem w repozytorium GitHub, podając przykład polecenia, odpowiedzi i oczekiwanego zachowania.</p></details>
