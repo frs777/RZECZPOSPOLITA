@@ -126,3 +126,14 @@ W świecie gry można pokazać, że postać wierzy w czary lub widzi znak nadprz
 ## 11. Granice obecnej syntezy
 
 To pierwszy szkic oparty na zestawie źródeł wtórnych i wybranych zbiorów źródeł pierwotnych. Nie rozstrzyga jeszcze szczegółowych kwestii regionalnych, codziennej gospodarki, praktyki wymiaru sprawiedliwości, języków, uzbrojenia, ubiorów kobiecych, rzemiosła, transportu ani dokładnej chronologii konfliktów. Te obszary mają być uzupełniane osobnymi notami z oznaczeniem zakresu, daty i regionu.
+
+
+## 12. Jeńcy, przemoc i wymiar sprawiedliwości — uwaga dla settingu
+
+W narracji nie należy zakładać, że pojmanie automatycznie oznacza bezpieczne uwięzienie, formalny proces albo łagodne traktowanie. W realiach wojny i słabej kontroli państwowej mogły występować samosądy, odwet, egzekucje doraźne, przemoc wobec jeńców, wykup, wymiana i zatrzymywanie osób jako zakładników. Nie tworzy to jednak jednej, powszechnej reguły dla wszystkich oddziałów, sprawców, regionów i lat.
+
+Przy odtwarzaniu losu konkretnego jeńca trzeba rozdzielić: (1) normę prawną i właściwą jurysdykcję, (2) rozkaz oraz dyscyplinę oddziału, (3) praktykę lokalną, (4) status, pochodzenie i wartość polityczną lub okupową pojmanego, (5) interes dowódcy i jego ludzi. Wojska państwowe, prywatne oddziały magnackie, pospolite ruszenie, załogi i grupy działające na własną rękę nie musiały postępować jednakowo.
+
+Kary cielesne, hańbiące i śmierci występowały w dawnym porządku prawnym, ale ich rodzaj i zastosowanie zależały od stanu oskarżonego, kwalifikacji czynu, miejsca, czasu i sądu. Nie wolno przenosić jednej kary na wszystkie grupy społeczne ani twierdzić, że każda osoba określonej narodowości lub profesji spotykała ten sam los. Trzeba odróżniać normę zapisaną w prawie od jej wykonania oraz od przemocy pozasądowej.
+
+**Luka badawcza:** szczegółowa praktyka karania rozbójników, zbójców, infamisów, dezerterów, zdrajców i jeńców wymaga dalszego sprawdzenia w aktach sądowych, księgach grodzkich, źródłach wojskowych, korespondencji i lokalnych opracowaniach. Obecna notatka wyznacza zasady ostrożnej rekonstrukcji; nie jest katalogiem kar ani dowodem na częstotliwość poszczególnych egzekucji.

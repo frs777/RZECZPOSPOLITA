@@ -4,7 +4,7 @@ Lista uwag i propozycji zmian zbieranych podczas testów kampanii. Po zakończen
 
 ## Zebrane uwagi
 
-- [ ] **Start kampanii — wybór miejsca rozpoczęcia przez MG**
+- [x] **Start kampanii — wybór miejsca rozpoczęcia przez MG**
   - MG samodzielnie wyznacza konkretną miejscowość i miejsce rozpoczęcia przygody.
   - Wybór powinien wynikać z realiów historycznych, daty kampanii, regionu oraz przeszłości i pochodzenia bohatera.
   - MG przedstawia sytuację początkową i osadza w niej bohatera.

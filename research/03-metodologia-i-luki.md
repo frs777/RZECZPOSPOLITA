@@ -114,3 +114,15 @@ Każda karta świata powinna mieć pola:
 - **Elementy fikcyjne (jawnie oznaczone)**
 
 Nie tworzyć „faktu świata” na podstawie jednego fragmentu wyniku wyszukiwania. Co najmniej dwa niezależne opracowania albo jedno wiarygodne opracowanie oparte na konkretnym źródle pierwotnym powinno potwierdzać istotną informację. W przypadku sporu należy zachować obie wersje i nie rozstrzygać go arbitralnie.
+
+
+## 7. Standard badania przemocy, jeńców i kar
+
+- Rozdzielać normę prawną, praktykę sądową, rozkaz wojskowy, dyscyplinę oddziału, samosąd i odwet. Nie traktować ich jako jednego systemu.
+- Każde twierdzenie o karze wiązać z datą, regionem, stanem oskarżonego, rodzajem czynu i właściwą jurysdykcją. Ogólne określenie „prawo Rzeczypospolitej” nie wystarcza do rozstrzygnięcia konkretnej sprawy.
+- Akty prawne (w tym edycje *Volumina Constitutionum*) zestawiać z aktami sądowymi, księgami grodzkimi, źródłami miejskimi, korespondencją, rachunkami i dokumentacją wojskową. Norma prawna nie dowodzi sama przez się, jak często była stosowana.
+- Los jeńca analizować oddzielnie od losu skazanego: uwzględniać możliwość wymiany, okupu, zakładnictwa, przesłuchania, przekazania władzom, egzekucji lub przemocy pozasądowej, ale nie zakładać automatycznie żadnego z tych rozwiązań.
+- Unikać uogólnień narodowościowych i wyznaniowych. Pochodzenie mogło wpływać na postrzeganie człowieka i decyzje jego oprawców, lecz nie wolno z pojedynczego przypadku tworzyć uniwersalnej reguły.
+- Przy braku źródeł oznaczać rekonstrukcję jako prawdopodobną albo fikcyjną. Nie podawać niezweryfikowanych przykładów, częstotliwości ani szczegółowych taryf kar jako faktów.
+
+**Priorytet do dalszego researchu:** praktyka karania rozbójników i zbójców, infamia i jej skutki, wojskowe egzekucje i dyscyplina, traktowanie jeńców, okup i wymiana oraz różnice między sądownictwem grodzkim, ziemskim, miejskim i wojskowym.

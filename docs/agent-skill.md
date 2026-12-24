@@ -4,7 +4,7 @@ Ten pakiet udostępnia Mistrza Gry RZECZPOSPOLITA w środowiskach obsługującyc
 
 ## Pakiet
 
-Archiwum dystrybucyjne: `dist/rzeczpospolita-mg-agent-skill.zip`.
+Archiwum dystrybucyjne: `dist/rzeczpospolita-mg-agent-skill-0.1.3.zip`.
 
 Archiwum zawiera pojedynczy Skill: plik `SKILL.md` w katalogu głównym oraz katalog `references/` z materiałami historycznymi, mechaniką, formatem punktu kontrolnego i modułem tworzenia życiorysu bohatera. Nie zawiera skryptów, zależności, sekretów ani plików platformowych.
 
@@ -23,7 +23,7 @@ Rozpakuj folder Skill o nazwie `rzeczpospolita-mg` do odpowiedniego katalogu:
 
 ### Gemini w przeglądarce (Gemini Apps)
 
-1. Pobierz archiwum `dist/rzeczpospolita-mg-agent-skill.zip`.
+1. Pobierz archiwum `dist/rzeczpospolita-mg-agent-skill-0.1.3.zip`.
 2. Otwórz w Gemini stronę Skills.
 3. Wybierz Create → Upload.
 4. Wskaż ZIP. W archiwum `SKILL.md` znajduje się na najwyższym poziomie.

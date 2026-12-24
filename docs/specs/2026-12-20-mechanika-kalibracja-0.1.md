@@ -247,3 +247,40 @@ Przed uznaniem balansu za stabilny przeprowadź scenariusze:
 - błogosławieństwo +1 i klątwa −1 mają ograniczony, jawny zakres i termin wygaśnięcia.
 
 Po każdej próbie sprawdź, czy kompetencje mają znaczenie, modyfikatory nie dominują, porażka nie blokuje gry, a konsekwencje są proporcjonalne.
+
+## 15. Jeńcy, odwet i kary
+
+Ta część określa logikę świata i decyzji NPC; nie tworzy nowej tabeli kar ani automatycznego wyniku dla każdego pojmanego.
+
+### Los pojmanego
+
+Pojmanie samo w sobie nie zapewnia bezpieczeństwa. Ustal, kto schwytał jeńca, pod czyją komendą działa, jaki jest charakter oddziału, czy istnieje rozkaz, jaka jest waga zarzutów i czy sytuacja pozwala na kontrolę nad ludźmi. Możliwe następstwa obejmują:
+- doraźne zabicie lub odwet, zwłaszcza w warunkach chaosu, świeżych strat, zagrożenia albo silnej wrogości;
+- egzekucję z rozkazu dowódcy lub władz, jeśli istnieje podstawa i realna możliwość jej wykonania;
+- przekazanie jeńca sądowi, staroście, komendantowi, właścicielowi dóbr lub innej właściwej władzy;
+- zatrzymanie dla przesłuchania, informacji, wymiany, okupu, zakładnictwa albo demonstracji politycznej;
+- oszczędzenie, uwolnienie lub leczenie z powodu rozkazu, interesu, więzi, religijnych skrupułów, honoru lub osobistej decyzji.
+
+Nie wybieraj zawsze najłagodniejszej opcji. Nie wybieraj też automatycznie najokrutniejszej. Rozstrzygaj na podstawie konkretnych motywacji, dyscypliny, presji, czasu i możliwości.
+
+### Wartość i status
+
+Ranga, pochodzenie, majątek, urząd, koneksje, wiedza i możliwość wymiany wpływają na wartość jeńca. Znaczny przeciwnik może być wart żywy więcej niż martwy; ubogi rabuś, który nie ma informacji ani patrona, może nie mieć podobnej wartości. Status nie gwarantuje jednak bezpieczeństwa: wściekły tłum, samowola żołnierzy, rozkaz lub odwet mogą przeważyć nad kalkulacją.
+
+Nie zakładaj, że wszyscy pojmani są traktowani jednakowo. Uwzględniaj również różnice między jeńcami wojennymi, schwytanymi napastnikami, podejrzanymi o zdradę, rozbójnikami, poddanymi, szlachtą i osobami chronionymi przez wpływowego patrona.
+
+### Kary i jurysdykcja
+
+Rozróżniaj:
+- samosąd i odwet, które nie są wyrokiem sądowym;
+- wojskową dyscyplinę i decyzję dowódcy;
+- karę wymierzaną przez właściwy sąd lub władzę;
+- przemoc prywatną, zajazd i zemstę rodową.
+
+Rodzaj kary zależy od czasu, regionu, stanu społecznego, rodzaju czynu, właściwego prawa i praktyki sądowej. W realiach epoki możliwe były kary cielesne, hańbiące i śmierci, w tym chłosta, piętnowanie, okaleczenie, powieszenie, ścięcie i łamanie kołem. Nie przedstawiaj jednak katalogu kar jako uniwersalnego taryfikatora: ustal podstawę prawną i jurysdykcję, a gdy ich nie znasz, zaznacz niepewność i wybierz ostrożną rekonstrukcję.
+
+### Konsekwencje dla świata
+
+Przemoc może przynieść natychmiastową korzyść, ale także uruchomić zemstę, skargę, konflikt z patronem, utratę reputacji, nieposłuszeństwo, dezercję, bunt lub represje wobec niewinnych. Świadkowie, krewni, przełożeni i lokalne wspólnoty reagują zgodnie z własnym interesem. Nie zakładaj ani bezkarności, ani automatycznej kary.
+
+W narracji pokaż decyzję, jej bezpośredni skutek i wiarygodne następstwa. Nie opisuj technicznego instruktażu tortur lub egzekucji; nie jest on potrzebny do przedstawienia brutalności epoki.

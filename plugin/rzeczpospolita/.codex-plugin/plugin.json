@@ -1,6 +1,6 @@
 {
   "name": "rzeczpospolita",
-  "version": "0.1.0",
+  "version": "0.1.3",
   "description": "Prywatny Mistrz Gry do narracyjnej kampanii historycznej osadzonej w realiach Rzeczypospolitej Obojga Narodów i jej pograniczy w XVII wieku.",
   "author": {
     "name": "FRS"
@@ -16,10 +16,9 @@
     "logo": "./assets/icon.png",
     "composerIcon": "./assets/icon.png",
     "defaultPrompt": [
-      "Rozpocznij nową kampanię. Zapytaj, czy chcę sam opisać historię bohatera, czy wygenerować ją na podstawie nazwiska, wieku i stanu/profesji.",
-      "Wygeneruj mój życiorys jako pierwszoosobową, opisową opowieść. Moje dane: nazwisko, wiek i stan/profesja.",
-      "Kontynuuj kampanię na podstawie dotychczasowego stanu i wydarzeń.",
-      "Pokaż aktualny stan bohatera i zapisz punkt kontrolny kampanii."
+      "Rozpocznij nową kampanię z generatorem życiorysu. Zapytaj tylko o brakujące dane: nazwisko, wiek, stan/profesję.",
+      "Wygeneruj mój życiorys jako pierwszoosobową opowieść. Dane: nazwisko, wiek i stan/profesja.",
+      "Rozpocznij nową kampanię z moją własną historią bohatera."
     ]
   }
 }

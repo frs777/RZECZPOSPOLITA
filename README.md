@@ -1,7 +1,7 @@
 # RZECZPOSPOLITA
 
 **Narracyjny Mistrz Gry do historycznego RPG w realiach Rzeczypospolitej Obojga Narodów**
-**Wersja pluginu:** 0.1.0
+**Wersja pluginu:** 0.1.3
 **Autor projektu:** FRS
 **Język:** polski
 **Status:** wersja do testów rozgrywki
@@ -39,7 +39,7 @@ Archiwum źródłowe pluginu znajduje się w katalogu [plugin/rzeczpospolita](pl
    git clone https://github.com/frs777/RZECZPOSPOLITA.git
    ```
 2. Odszukaj katalog `plugin/rzeczpospolita/`. To katalog pakietu pluginu — nie katalog główny całego repozytorium.
-3. Użyj obsługi importu/instalacji lokalnych pluginów w kliencie zgodnym z formatem Agent Plugins 1.0, wskazując ten katalog lub przygotowane archiwum `dist/rzeczpospolita-0.1.0-build3.zip`, zależnie od wymagań danego klienta.
+3. Użyj obsługi importu/instalacji lokalnych pluginów w kliencie zgodnym z formatem Agent Plugins 1.0, wskazując ten katalog lub przygotowane archiwum `dist/rzeczpospolita-0.1.3.zip`, zależnie od wymagań danego klienta.
 4. Jeśli klient nie udostępnia importu pluginów z pliku lub katalogu, sam kod repozytorium nie instaluje pluginu w ChatGPT. Dostępność importu zależy od funkcji i uprawnień danego konta oraz klienta.
 
 **Uwaga:** repozytorium zawiera źródła i paczkę projektu, ale nie jest samo w sobie instalatorem. Publiczne repozytorium nie publikuje automatycznie pluginu w katalogu ChatGPT. Ewentualna publikacja lub udostępnienie pluginu w ChatGPT to odrębna operacja.
@@ -66,7 +66,7 @@ Gracz nie musi znać mechaniki ani samodzielnie przygotowywać scenariusza. Wypo
 
 ### Zapis i przenoszenie kampanii
 
-Kampania jest przechowywana w historii bieżącej rozmowy. Plugin nie ma własnej zewnętrznej bazy danych i nie synchronizuje automatycznie stanu między wątkami.
+Kampania jest przechowywana w historii bieżącej rozmowy oraz w jawnych snapshotach Markdown. Polecenia `md zapisz` i `md wczytaj` umożliwiają przenoszenie stanu między sesjami. Plugin nie ma własnej zewnętrznej bazy danych ani automatycznej synchronizacji między wątkami.
 
 Przed przeniesieniem kampanii do nowej rozmowy poproś o pełny **punkt kontrolny kampanii**, a następnie wklej go w nowym wątku. Nie zakładaj, że nowa rozmowa zna wydarzenia z poprzedniej.
 
@@ -78,17 +78,17 @@ Przed przeniesieniem kampanii do nowej rozmowy poproś o pełny **punkt kontroln
 - `docs/tests/` — raporty weryfikacji mechaniki.
 - `docs/raporty/` — raport utworzenia pluginu.
 - `dist/` — zbudowane archiwa pakietu.
-- `todo.md` — lista uwag z testów i propozycji do kolejnej aktualizacji.
+- `TODO.md` — lista uwag z testów i propozycji do kolejnej aktualizacji.
 
-## Status i ograniczenia wersji 0.1.0
+## Status i ograniczenia wersji 0.1.3
 
 To pierwsza wersja przeznaczona do praktycznych testów. Mechanika jest robocza i wymaga kalibracji w toku rozgrywek. Testy statyczne mechaniki nie zastępują testów narracyjnych w rozmowie z aktywnym pluginem.
 
-Kampania nie ma trwałej pamięci poza historią rozmowy i jawnie przenoszonymi zapisami kontrolnymi. Szczegóły historyczne należy rozróżniać na potwierdzone fakty, prawdopodobne rekonstrukcje i fikcję kampanii.
+Trwałość poza historią rozmowy zapewnia jawny plik snapshotu. Snapshot zawiera rejestr dokonań, księgę majątku i ekwipunku, chronologię, stan świata oraz punkt wznowienia. Szczegóły historyczne należy rozróżniać na potwierdzone fakty, prawdopodobne rekonstrukcje i fikcję kampanii.
 
 ## Zgłaszanie uwag
 
-Błędy i obserwacje z rozgrywki należy opisywać jako konkretne przykłady: polecenie gracza, odpowiedź Mistrza Gry, oczekiwane zachowanie. Zebrane uwagi trafiają do [todo.md](todo.md). Zmiany zasad i pluginu powinny być grupowane w spójne aktualizacje, z testami regresyjnymi.
+Błędy i obserwacje z rozgrywki należy opisywać jako konkretne przykłady: polecenie gracza, odpowiedź Mistrza Gry, oczekiwane zachowanie. Zebrane uwagi trafiają do [TODO.md](TODO.md). Zmiany zasad i pluginu powinny być grupowane w spójne aktualizacje, z testami regresyjnymi.
 
 ## Licencja
 
@@ -102,6 +102,6 @@ Licencja MIT nie oznacza, że prywatny plugin został opublikowany w katalogu Ch
 Mistrz Gry jest dostępny również jako samodzielny pakiet zgodny ze standardem Agent Skills, przeznaczony m.in. dla OpenCode, Codex, Claude Code, Gemini CLI i Gemini Apps:
 
 - [Instrukcja instalacji i użycia](docs/agent-skill.md)
-- [Pobierz pakiet Agent Skill](dist/rzeczpospolita-mg-agent-skill.zip)
+- [Pobierz pakiet Agent Skill](dist/rzeczpospolita-mg-agent-skill-0.1.3.zip)
 
 Pakiet korzysta z istniejącego źródła Skill w `plugin/rzeczpospolita/skills/rzeczpospolita-mg/`; nie tworzy odrębnej wersji mechaniki.

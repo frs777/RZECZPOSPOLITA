@@ -1,7 +1,7 @@
 # RZECZPOSPOLITA
 
 **Autor / developer:** FRS  
-**Wersja:** 0.1.0  
+**Wersja:** 0.1.3  
 **Przeznaczenie:** prywatny plugin ChatGPT, skills-only  
 **Widoczność zamierzona:** PRIVATE
 
@@ -27,4 +27,10 @@ Kampania jest przechowywana w historii bieżącej rozmowy i w jawnych zapisach k
 
 ## Status
 
-Wersja 0.1.0 jest pierwszą wersją do prób rozgrywki. Szczegółowa kalibracja liczbowa pozostaje robocza i może być zmieniana wyłącznie po uzgodnieniu z użytkownikiem.
+Wersja 0.1.3 rozwija wcześniejszą wersję testową o generator życiorysu, rejestry dokonań, księgę majątku oraz snapshot kampanii 2.0. Szczegółowa kalibracja liczbowa pozostaje robocza i może być zmieniana wyłącznie po uzgodnieniu z użytkownikiem.
+## Nowości 0.1.3
+
+- Ukryty rejestr istotnych dokonań i prób oraz ostrożna ocena rozwoju i regresu.
+- Otwarta lista szerokich umiejętności, bez dublowania siedmiu Cech.
+- Jedna księga pieniędzy, majątku i ekwipunku.
+- Snapshot kampanii v2.0 i komendy `md zapisz` / `md wczytaj`.
